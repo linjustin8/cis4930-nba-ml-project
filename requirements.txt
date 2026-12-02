@@ -5,5 +5,7 @@ matplotlib>=3.8
 seaborn>=0.13
 scikit-learn>=1.5
 tensorflow>=2.16  # neural networks notebook (11); tested with 2.22
+xgboost>=2.0      # notebook 15; tested with 3.4
+catboost>=1.2     # notebook 16; tested with 1.2.10
 ipykernel>=6.29   # runs the notebook in VS Code / Jupyter
 nbconvert>=7.16   # headless run: jupyter nbconvert --to notebook --execute --inplace notebooks/01_data_investigation.ipynb
